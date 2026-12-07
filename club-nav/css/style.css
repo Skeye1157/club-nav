@@ -326,12 +326,55 @@ main:focus {
 
 /* F1: You are here */
 
+  .main-nav a {
+    background-color: #CADCFC;
+    color: #1F3864;
+  }
 
 /* F2: Hover and focus */
 
+  .main-nav a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
 
+  .sub-toggle a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  a :focus-visible {
+    outline: 3px;
+    outline-style: solid;
+    outline-color: #1F3864;
+  }
+
+  button :focus-visible {
+    outline: 3px;
+    outline-style: solid;
+    outline-color: #1F3864;
+  }
+
+  .site-header :focus-visible {
+    outline-color: #FCDB8F;
+    outline-offset: -3px;
+  }
+
+  .site-footer :focus-visible {
+    outline-color: #FCDB8F;
+  }
 /* F3: Skip link */
 
+  .skip-link {
+    z-index: 100;
+    position: absolute;
+    top: -100px;
+    left: 16px;
+  }
+
+  .skip-link:focus {
+    top: 12px;
+  }
 
 /* ==========================================================
    PART 2: STICKY HEADER AND JUMP LINKS
