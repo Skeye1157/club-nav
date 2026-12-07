@@ -326,7 +326,7 @@ main:focus {
 
 /* F1: You are here */
 
-  .main-nav a {
+  .main-nav a[aria-current="page"] {
     background-color: #CADCFC;
     color: #1F3864;
   }
@@ -388,12 +388,11 @@ main:focus {
     top: 0;
   }
 
+/* J2: Jump links that don't hide under the header */
+
   [id] {
     scroll-margin-top: 80px;
   }
-
-/* J2: Jump links that don't hide under the header */
-
 
 /* ==========================================================
    PART 3: NAVIGATION PATTERNS
@@ -401,12 +400,52 @@ main:focus {
 
 /* P1: Breadcrumbs */
 
+  .breadcrumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+  }
 
+  .breadcrumbs li + li::before {
+    content: "\203A";
+    margin-right: 8px;
+    color: #4A5F8C;
+  }
 /* P2: Dropdown menu, CSS (the JavaScript is in js/nav.js) */
 
+  .submenu.open {
+    display: block;
+  }
+
+  @media (min-width: 900px) {
+    .has-sub {
+      position: relative;
+    }
+    .submenu {
+      position: absolute;
+      top: 100%;
+      right: 0px;
+      width: 180px;
+      z-index: 20;
+    }
+  }
 
 /* P4: Footer navigation */
 
+  .footer-nav{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+  }
+
+  @media (min-width: 600px) {
+    .footer-nav {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
 
 /* ==========================================================
    STRETCH (only after everything above is done and pushed)
