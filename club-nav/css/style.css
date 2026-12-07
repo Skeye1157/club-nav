@@ -372,7 +372,7 @@ main:focus {
     left: 16px;
   }
 
-  .skip-link:focus {
+  .skip-link :focus {
     top: 12px;
   }
 
@@ -382,6 +382,15 @@ main:focus {
 
 /* J1: Sticky header */
 
+  .site-header {
+    position: sticky;
+    z-index: 10;
+    top: 0;
+  }
+
+  [id] {
+    scroll-margin-top: 80px;
+  }
 
 /* J2: Jump links that don't hide under the header */
 
